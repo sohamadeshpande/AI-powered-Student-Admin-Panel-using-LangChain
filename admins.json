@@ -1,0 +1,211 @@
+[
+  {
+    "adminId": "A001",
+    "username": "admin_grade8",
+    "password": "grade8pass123",
+    "fullName": "Grade 8 Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 8,
+      "class": "A"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A002",
+    "username": "admin_grade8b",
+    "password": "grade8bpass123",
+    "fullName": "Grade 8B Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 8,
+      "class": "B"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A003",
+    "username": "admin_grade9",
+    "password": "grade9pass123",
+    "fullName": "Grade 9 Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 9,
+      "class": "A"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A004",
+    "username": "admin_grade9b",
+    "password": "grade9bpass123",
+    "fullName": "Grade 9B Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 9,
+      "class": "B"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A005",
+    "username": "admin_grade10",
+    "password": "grade10pass123",
+    "fullName": "Grade 10 Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 10,
+      "class": "C"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A006",
+    "username": "admin_north",
+    "password": "northpass123",
+    "fullName": "North Region Administrator",
+    "role": "region_admin",
+    "scope": {
+      "region": "North"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A007",
+    "username": "admin_south",
+    "password": "southpass123",
+    "fullName": "South Region Administrator",
+    "role": "region_admin",
+    "scope": {
+      "region": "South"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A008",
+    "username": "admin_east",
+    "password": "eastpass123",
+    "fullName": "East Region Administrator",
+    "role": "region_admin",
+    "scope": {
+      "region": "East"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A009",
+    "username": "admin_west",
+    "password": "westpass123",
+    "fullName": "West Region Administrator",
+    "role": "region_admin",
+    "scope": {
+      "region": "West"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A010",
+    "username": "admin_grade11",
+    "password": "grade11pass123",
+    "fullName": "Grade 11 Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 11,
+      "class": "A"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A011",
+    "username": "admin_grade11b",
+    "password": "grade11bpass123",
+    "fullName": "Grade 11B Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 11,
+      "class": "B"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A012",
+    "username": "admin_grade12",
+    "password": "grade12pass123",
+    "fullName": "Grade 12 Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 12,
+      "class": "A"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A013",
+    "username": "admin_central",
+    "password": "centralpass123",
+    "fullName": "Central Coordinator",
+    "role": "region_admin",
+    "scope": {
+      "region": "Central"
+    },
+    "permissions": ["view_students", "view_reports", "view_analytics"]
+  },
+  {
+    "adminId": "A014",
+    "username": "admin_grade10b",
+    "password": "grade10bpass123",
+    "fullName": "Grade 10B Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 10,
+      "class": "B"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A015",
+    "username": "admin_grade12b",
+    "password": "grade12bpass123",
+    "fullName": "Grade 12B Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 12,
+      "class": "B"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A016",
+    "username": "admin_northeast",
+    "password": "northeastpass123",
+    "fullName": "Northeast Region Administrator",
+    "role": "region_admin",
+    "scope": {
+      "region": "Northeast"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A017",
+    "username": "admin_grade9c",
+    "password": "grade9cpass123",
+    "fullName": "Grade 9C Administrator",
+    "role": "class_admin",
+    "scope": {
+      "grade": 9,
+      "class": "C"
+    },
+    "permissions": ["view_students", "view_reports"]
+  },
+  {
+    "adminId": "A018",
+    "username": "admin_southeast",
+    "password": "southeastpass123",
+    "fullName": "Southeast Region Administrator",
+    "role": "region_admin",
+    "scope": {
+      "region": "Southeast"
+    },
+    "permissions": ["view_students", "view_reports"]
+  }
+]

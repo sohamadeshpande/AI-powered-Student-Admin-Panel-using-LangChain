@@ -1,0 +1,182 @@
+[
+  {
+    "studentId": "S001",
+    "name": "Alice Johnson",
+    "grade": 8,
+    "class": "A",
+    "region": "North",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 85,
+    "upcomingQuizDate": "2024-08-15"
+  },
+  {
+    "studentId": "S002",
+    "name": "Bob Williams",
+    "grade": 8,
+    "class": "A",
+    "region": "North",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 72,
+    "upcomingQuizDate": "2024-08-15"
+  },
+  {
+    "studentId": "S003",
+    "name": "Charlie Brown",
+    "grade": 8,
+    "class": "B",
+    "region": "North",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 65,
+    "upcomingQuizDate": "2024-08-22"
+  },
+  {
+    "studentId": "S004",
+    "name": "Diana Miller",
+    "grade": 9,
+    "class": "A",
+    "region": "South",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 92,
+    "upcomingQuizDate": "2024-08-17"
+  },
+  {
+    "studentId": "S005",
+    "name": "Ethan Davis",
+    "grade": 9,
+    "class": "A",
+    "region": "South",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 45,
+    "upcomingQuizDate": "2024-08-17"
+  },
+  {
+    "studentId": "S006",
+    "name": "Fiona Garcia",
+    "grade": 10,
+    "class": "C",
+    "region": "East",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 78,
+    "upcomingQuizDate": "2024-08-24"
+  },
+  {
+    "studentId": "S007",
+    "name": "George Rodriguez",
+    "grade": 8,
+    "class": "A",
+    "region": "North",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 55,
+    "upcomingQuizDate": "2024-08-22"
+  },
+  {
+    "studentId": "S008",
+    "name": "Hannah Wilson",
+    "grade": 9,
+    "class": "B",
+    "region": "South",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 88,
+    "upcomingQuizDate": "2024-08-20"
+  },
+  {
+    "studentId": "S009",
+    "name": "Isaac Martinez",
+    "grade": 11,
+    "class": "A",
+    "region": "West",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 91,
+    "upcomingQuizDate": "2024-08-25"
+  },
+  {
+    "studentId": "S010",
+    "name": "Julia Thompson",
+    "grade": 11,
+    "class": "B",
+    "region": "Central",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 68,
+    "upcomingQuizDate": "2024-08-18"
+  },
+  {
+    "studentId": "S011",
+    "name": "Kevin Lee",
+    "grade": 12,
+    "class": "A",
+    "region": "North",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 94,
+    "upcomingQuizDate": "2024-08-26"
+  },
+  {
+    "studentId": "S012",
+    "name": "Laura White",
+    "grade": 10,
+    "class": "C",
+    "region": "West",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 71,
+    "upcomingQuizDate": "2024-08-23"
+  },
+  {
+    "studentId": "S013",
+    "name": "Michael Chen",
+    "grade": 8,
+    "class": "B",
+    "region": "Central",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 82,
+    "upcomingQuizDate": "2024-08-19"
+  },
+  {
+    "studentId": "S014",
+    "name": "Olivia Martinez",
+    "grade": 10,
+    "class": "B",
+    "region": "Northeast",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 89,
+    "upcomingQuizDate": "2024-08-28"
+  },
+  {
+    "studentId": "S015",
+    "name": "Patrick Quinn",
+    "grade": 12,
+    "class": "B",
+    "region": "Southeast",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 76,
+    "upcomingQuizDate": "2024-08-30"
+  },
+  {
+    "studentId": "S016",
+    "name": "Quinn Harris",
+    "grade": 9,
+    "class": "C",
+    "region": "Northeast",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 79,
+    "upcomingQuizDate": "2024-08-21"
+  },  
+  {
+    "studentId": "S017",
+    "name": "Rachel Green",
+    "grade": 11,
+    "class": "C",
+    "region": "Southeast",
+    "submissionStatus": "submitted",
+    "lastWeekPerformance": 87,
+    "upcomingQuizDate": "2024-08-27"
+  },
+  {
+    "studentId": "S018",
+    "name": "Samuel Adams",
+    "grade": 10,
+    "class": "B",
+    "region": "Southeast",
+    "submissionStatus": "pending",
+    "lastWeekPerformance": 60,
+    "upcomingQuizDate": "2024-08-25"
+  }
+]
